@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Music Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">🎵 Virtual Music Studio</h1>
+
+  <div class="controls">
+    <button onclick="selectInstrument('guitar')">Guitar</button>
+    <button onclick="selectInstrument('bass')">Bass</button>
+    <button onclick="selectInstrument('keyboard')">Keyboard</button>
+    <button onclick="selectInstrument('drums')">Drums</button>
+    <button class="clear" onclick="clearSelection()">Clear</button>
+  </div>
+
+  <div class="studio">
+    <div class="instrument" id="guitar">
+      🎸
+      <p>Guitar</p>
+    </div>
+
+    <div class="instrument" id="bass">
+      🎸
+      <p>Bass</p>
+    </div>
+
+    <div class="instrument" id="keyboard">
+      🎹
+      <p>Keyboard</p>
+    </div>
+
+    <div class="instrument" id="drums">
+      🥁
+      <p>Drums</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
